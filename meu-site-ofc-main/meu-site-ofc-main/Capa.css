@@ -1,0 +1,41 @@
+body{
+    margin: 0%;
+    height: 100vh;
+background: linear-gradient(109deg, rgba(10, 12, 16, 0.5) 15%, rgba(10, 12, 16, 0.3) 50%, rgba(10, 12, 16, 0.5) 85%), url(img/imagem\ de\ capa.png);
+    background-size: cover;
+    background-position: center;
+    color:rgb(rgb(17, 0, 255), yellow, blue);
+    font-family: 'Times New Roman',Times,serif;
+}
+.main{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+h1{
+    font-size: 64px;
+    margin: 0 0 24px 0;
+    color:#dee75c;
+}
+p{
+    border-top: solid 5px white ;
+    padding: 10px;
+    background-color:yellow;
+    border-radius: 50px;
+}
+button{
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+a{
+    font-weight: 700;
+    padding: 10px;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    background-color:rgb(163, 163, 13);
+    border-radius: 12px;
+}

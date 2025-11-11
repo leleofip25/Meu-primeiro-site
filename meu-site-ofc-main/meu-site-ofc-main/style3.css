@@ -1,0 +1,471 @@
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+.principal {
+    margin-top: 40px;
+}
+body {
+       font-family: "Titillium Web", sans-serif;
+    line-height: 1.6;
+    background-color: #eee780;
+    color: #000000;
+}
+
+header {
+    background-color: #d4c960;
+    color: #000000;
+    /* header maior */
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    gap: 24px;
+}
+
+header .logo h1 {
+    margin: 0;
+    /* maior largura do texto do header */
+    font-size: 2.2rem;
+    line-height: 1;
+    position: relative;
+    right: -35%;
+    bottom: 65px;
+}
+
+nav {
+    display: block;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: 700;
+    /* aumentar tamanho do texto do menu */
+    font-size: 1.15rem;
+    padding: 10px 16px;
+    border-radius: 8px;
+}
+
+nav a:hover {
+    background: rgba(0,0,0,0.06);
+}
+
+@media screen and (max-width: 700px) {
+    header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+    nav a {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+/* Carrossel */
+.carousel {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    margin: 30px auto;
+    max-width: 800px;
+}
+
+.carousel-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.carousel-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    transition: transform 0.5s ease-in-out;
+    
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+.carousel-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 8px;
+    background: rgba(15, 15, 15, 0.288);
+    color: white;
+    text-align: center;
+}
+
+.carousel-caption h2 {
+    font-size: 1.8em;
+    margin-bottom: 4px;
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+}
+
+.carousel-caption p {
+    font-size: 1em;
+    margin: 0;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+}
+
+.carousel-prev,
+.carousel-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 16px 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    font-size: 24px;
+    z-index: 1;
+    transition: background-color 0.3s;
+}
+
+.carousel-prev:hover,
+.carousel-next:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.carousel-prev {
+    left: 10px;
+}
+
+.carousel-next {
+    right: 10px;
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 1;
+}
+
+.carousel-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.carousel-dot.active {
+    background: white;
+}
+
+/* Estilo para outras imagens */
+.imagem-energia {
+    text-align: center;
+    margin: 20px auto;
+    max-width: 975px;
+}
+
+.imagem-energia img {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .carousel {
+        height: 300px;
+    }
+    
+    .carousel-caption h2 {
+        font-size: 1.8em;
+    }
+    
+    .carousel-caption p {
+        font-size: 1em;
+    }
+}
+
+/* Cards iniciais - cards e imagens ainda maiores */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+        margin: 48px auto 96px auto;
+    max-width: 1600px;
+
+}
+.cards-container .card a{
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+        margin: 48px auto 96px auto;
+    max-width: 1600px;
+    text-decoration: none;
+}
+/* Caixa de tópicos (resumo com bordas arredondadas) */
+.topics-box {
+    background: #fffdf0;
+    border: 2px solid #ffe066;
+    border-radius: 14px;
+    padding: 20px 22px;
+    max-width: 1100px;
+    margin: 24px auto;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.topics-box h2 {
+    margin: 0 0 12px 0;
+    font-size: 1.6rem;
+    color: #7b5f21;
+    text-align: center;
+}
+.topics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px 20px;
+}
+.topic {
+    background: rgba(255,255,255,0.8);
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.04);
+}
+.topic h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.05rem;
+    color: #c4a863;
+}
+.topic p {
+    margin: 0;
+    font-size: 0.98rem;
+    color: #333;
+    line-height: 1.4;
+}
+@media (max-width: 1000px) {
+    .topics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 620px) {
+    .topics-grid {
+        grid-template-columns: 1fr;
+    }
+    .topics-box {
+        padding: 16px;
+        margin: 16px 12px;
+    }
+}
+.card {
+    background: #fffbe6;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+    padding: 24px 16px 16px 16px;
+    text-align: center;
+    width: 360px; /* reduzido para 360px */
+    transition: transform 0.18s;
+    border: 2px solid #ffe066;
+    min-height: 360px; /* reduzido para 360px */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+}
+#objetivo-7 .box p{
+      font-family: "Titillium Web", sans-serif;
+}
+.card img {
+    width: 100%;
+    height: 180px; /* reduzido para 180px */
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+    margin-bottom: 16px;
+    border: 2px solid #ffe066;
+    display: block;
+}
+.card h3 {
+    font-size: 1.5em; /* ajustado para proporção */
+    margin-bottom: 14px;
+    color: #c4a863;
+    text-align: center;
+    font-weight: 700;
+}
+.card p {
+    font-size: 1.05em; /* ajustado para proporção */
+    color: #333;
+    margin: 0;
+    text-align: center;
+    line-height: 1.45;
+    padding: 0 10px;
+}
+@media (max-width: 1200px) {
+    .cards-container {
+        grid-template-columns: repeat(2, 360px);
+        gap: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .cards-container {
+        grid-template-columns: 360px;
+        gap: 24px;
+        padding: 0 16px;
+    }
+    .card {
+        width: 100%;
+        padding: 20px 10px 10px 10px;
+        min-height: 300px;
+    }
+    .card img {
+        height: 120px;
+    }
+}
+
+footer{
+    background:rgb(230, 230, 167);
+    color: black;
+    text-align: center;
+    padding: 10px;
+    font-size: 1.8em;
+    height: 8vh;
+}
+
+/* Cards da seção Ações - 3x2 pequenos e centralizados */
+.acoes-cards {
+    display: grid;
+    /* 3 colunas fixas com cards maiores (320px) */
+    grid-template-columns: repeat(3, 320px);
+    column-gap: 160px; 
+    row-gap: 60px; /* mantido espaço vertical */
+    margin: 50px auto; /* mantido margem vertical */
+    padding: 20px; /* mantido padding do container */
+    justify-items: center; /* centraliza itens dentro de cada célula */
+    justify-content: center; /* centraliza a grade dentro do container */
+}
+.acao-card {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    padding: 50px; /* aumentado padding interno */
+    width: 320px; /* aumentado tamanho do card */
+    text-align: center;
+    border: 1px solid rgba(0,0,0,0.04);
+}
+.acao-card img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+.acao-card img[src*="painel-solar.png"] {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+.acao-card h4 {
+    font-size: 1.05rem;
+    margin: 6px 0 6px 0;
+    color: #7b5f21;
+}
+.acao-card p {
+    font-size: 0.95rem;
+    margin: 0;
+    color: #333;
+}
+@media (max-width: 960px) {
+    /* em telas médias, exibir 2 colunas mantendo 320px por coluna */
+    .acoes-cards {
+        grid-template-columns: repeat(2, 320px);
+        justify-content: center;
+    }
+}
+@media (max-width: 640px) {
+    /* em telas pequenas, coluna única fluida */
+    .acoes-cards {
+        grid-template-columns: 1fr;
+        padding: 8px 12px;
+    }
+    .acao-card {
+        width: 100%;
+        max-width: 320px; /* aumentado limite máximo */
+        margin: 0 auto;
+    }
+}
+
+.box{
+    background: rgb(241, 241, 167);
+    padding: 10px;
+    text-align: center;
+    color: black;
+}
+.acao-card img[src*="retorno-do-investimento.png"]{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+.acao-card img[src*="ciencia-e-tecnologia.png"]{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+.acao-card img[src*="melhoria-continua.png"]{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+.acao-card img[src*="cooperation.png"]{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+.acao-card img[src*="linhas-de-energia.png"]{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+
